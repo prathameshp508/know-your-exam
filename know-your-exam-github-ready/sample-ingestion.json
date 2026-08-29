@@ -1,0 +1,34 @@
+[
+  {
+    "question_number": 1,
+    "question_text": "Which Article guarantees equality before the law?",
+    "options": {
+      "A": "Article 12",
+      "B": "Article 14",
+      "C": "Article 16",
+      "D": "Article 21"
+    },
+    "correct_answer": "B",
+    "subject": "General Knowledge",
+    "topic": "Indian Polity",
+    "chapter": "Fundamental Rights",
+    "difficulty": "Medium",
+    "has_diagram": false
+  },
+  {
+    "question_number": 2,
+    "question_text": "The Non-Cooperation Movement was launched in which year?",
+    "options": {
+      "A": "1919",
+      "B": "1920",
+      "C": "1922",
+      "D": "1930"
+    },
+    "correct_answer": "B",
+    "subject": "General Knowledge",
+    "topic": "Modern History",
+    "chapter": "National Movement",
+    "difficulty": "Medium",
+    "has_diagram": false
+  }
+]

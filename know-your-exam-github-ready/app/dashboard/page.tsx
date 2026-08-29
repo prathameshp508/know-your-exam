@@ -1,0 +1,9 @@
+import Link from 'next/link'; import {priority} from '../../lib/data';
+export default function Dashboard(){return <main className="page"><div className="container">
+<div className="eyebrow">CDS · Student dashboard</div><h1>Here's what matters today.</h1><p className="muted">A focused view of your readiness, priorities and next action.</p>
+<div className="grid grid4" style={{marginTop:20}}><div className="kpi"><small>Exam readiness</small><strong>68%</strong><span className="green">↑ 7% this month</span></div><div className="kpi"><small>Mock accuracy</small><strong>71%</strong></div><div className="kpi"><small>Topics mastered</small><strong>24</strong></div><div className="kpi"><small>Days remaining</small><strong>142</strong></div></div>
+<div className="notice" style={{marginTop:12}}><b>Today's recommendation:</b> Focus on Algebra before your next full mock. Your recent accuracy is 54%, while Algebra is a high-priority exam topic.</div>
+<div className="grid grid2" style={{marginTop:12}}>
+<div className="card"><h3>High-priority topics</h3>{priority['General Knowledge'].map(([name,val])=><div className="barRow" key={name}><span>{name}</span><div className="bar"><span style={{width:`${val}%`}}/></div><b>{val}</b></div>)}</div>
+<div className="card"><h3>Continue preparation</h3><div className="topic"><span>Practice Algebra</span><Link href="/mock-tests">Start →</Link></div><div className="topic"><span>Review Indian Polity</span><Link href="/intelligence">View →</Link></div><div className="topic"><span>Take a 20-question mixed mock</span><Link href="/mock-tests">Start →</Link></div><div className="topic"><span>Open AI Tutor</span><Link href="/ai-tutor">Ask →</Link></div></div>
+</div></div></main>}
